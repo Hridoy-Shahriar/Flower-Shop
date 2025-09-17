@@ -1,0 +1,308 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Lato", sans-serif;
+}
+
+/* shared styles */
+
+.section-heading {
+  text-align: center;
+  font-size: 40px;
+  font-weight: 800;
+  color: #272727;
+  margin-bottom: 16px;
+}
+
+.section-paragraph {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.paragraph {
+  font-size: 18px;
+  font-weight: 400;
+  color: #27272799;
+  line-height: 30px;
+}
+
+.praimary-btn {
+  padding: 20px 40px;
+  background-color: #e55473;
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.praimary-btn:hover {
+  background-color: #c43e55;
+}
+
+.praimary-btn:active {
+  background-color: #a83240;
+  scale: 0.98;
+}
+
+/* Shared styles end here */
+
+/* banner section styles */
+
+header {
+  background-color: rgba(229, 84, 115, 0.1);
+  padding-top: 50px;
+  margin-bottom: 170px;
+}
+
+.banner-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 75%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.banner-text {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+.banner-text h1 {
+  font-size: 80px;
+  font-weight: 800;
+  color: #272727;
+}
+
+.banner-text p {
+  max-width: 85%;
+}
+
+.banner-image img {
+  width: 100%;
+  vertical-align: middle;
+}
+
+/* banner section styles end here */
+
+/* featured section styles */
+.featured-section {
+  width: 75%;
+  max-width: 1440px;
+  margin: 0 auto 170px;
+}
+
+.featured-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: end;
+  gap: 24px;
+  margin-top: 48px;
+}
+
+.featured-card {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: center;
+  text-align: center;
+}
+
+.card-image-1 {
+  border-radius: 300px 300px 0 0;
+  background: rgba(167, 33, 98, 0.15);
+  width: 100%;
+  height: 538px;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+}
+
+.card-image-2 {
+  border-radius: 300px 300px 0 0;
+  background: rgba(5, 151, 160, 0.15);
+  width: 100%;
+  height: 538px;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+}
+
+.card-image-3 {
+  border-radius: 300px 300px 0 0;
+  background: rgba(71, 125, 17, 0.15);
+  width: 100%;
+  height: 538px;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+}
+
+.featured-card a {
+  color: #272727;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 35px;
+}
+
+/* featured section styles ends here */
+
+/* Info section styles */
+
+.info-section {
+  width: 75%;
+  max-width: 1440px;
+  margin: 0 auto 170px;
+  border-radius: 8px;
+  background: rgba(39, 39, 39, 0.05);
+}
+
+.info-section-cards {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  padding: 80px 0;
+}
+
+.info-card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  text-align: center;
+}
+
+.info-card-paragraph {
+  color: rgba(39, 39, 39, 0.8);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 35px;
+}
+
+/* Hot Deal Section Starts Here  */
+
+.hot-deal-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 75%;
+  max-width: 1440px;
+  margin: 0 auto 170px;
+}
+
+.hot-deal-text {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hot-deal-off {
+  color: #e55473;
+}
+
+.hot-deal-text p {
+  margin-bottom: 32px;
+}
+
+.hot-deal-image {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Instagram Section Starts Here */
+.instagram-section {
+  width: 75%;
+  max-width: 1440px;
+  margin: 0 auto 170px;
+}
+
+.instagram-images {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 48px;
+}
+
+.image img {
+  width: 100%;
+}
+/* Instagram Section Ends Here */
+
+/* Latest Deal Section Starts Here */
+
+.latest-deals-section {
+  width: 75%;
+  max-width: 1440px;
+  padding: 120px 0;
+  margin: 0 auto 170px;
+  background-image: url("./Flower Asset/Rectangle 9.png");
+  background-repeat: no-repeat;
+}
+
+.input-group {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 48px;
+}
+
+#email-input {
+  padding: 22px;
+  width: 600px;
+  font-weight: 400;
+  border: none;
+  border-radius: 8px;
+  margin-right: 16px;
+}
+
+.input-btn {
+  padding: 18px 30px;
+  background-color: #e55473;
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+/* Latest Deal Section Ends Here */
+
+/* Footer styles starts here */
+
+footer {
+  background-color: #111010;
+  padding: 130px 0;
+}
+
+.footer-heading {
+  color: #e55473;
+  font-size: 48px;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 24px;
+}
+#footer-heading-shop {
+  color: white;
+}
+
+#footer-paragraph {
+  color: rgba(255, 255, 255, 0.9);
+  text-align: center;
+  max-width: 625px;
+  margin: 0 auto 32px;
+}
+.footer-copyright {
+  color: rgba(255, 255, 255, 0.4);
+  text-align: center;
+}
